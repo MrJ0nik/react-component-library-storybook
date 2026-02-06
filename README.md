@@ -1,0 +1,9 @@
+<img width="1897" height="945" alt="Знімок екрана 2026-02-06 125244" src="https://github.com/user-attachments/assets/8a1afa5c-23a4-46bf-a001-d83a75eef4fd" />
+<img width="1909" height="968" alt="Знімок екрана 2026-02-06 125253" src="https://github.com/user-attachments/assets/904afc78-3c76-48cb-aa1d-e5da348fb308" />
+<img width="1908" height="929" alt="Знімок екрана 2026-02-06 125306" src="https://github.com/user-attachments/assets/be088f58-5396-4821-9f8b-15f90fe341c1" />
+<img width="1919" height="931" alt="Знімок екрана 2026-02-06 125330" src="https://github.com/user-attachments/assets/4808275a-6986-4d17-8f30-f82a5e222356" />
+<img width="1899" height="930" alt="Знімок екрана 2026-02-06 125347" src="https://github.com/user-attachments/assets/9e881b5a-efd1-46c4-96e1-93a33a6fcbd5" />
+<img width="1912" height="940" alt="Знімок екрана 2026-02-06 125402" src="https://github.com/user-attachments/assets/647792cf-ae61-455d-8693-0d4efb180c82" />
+<img width="1907" height="932" alt="Знімок екрана 2026-02-06 125423" src="https://github.com/user-attachments/assets/d6fc96a4-42fb-4110-8694-f327d7dcca13" />
+<img width="1909" height="953" alt="Знімок екрана 2026-02-06 125442" src="https://github.com/user-attachments/assets/7abbef29-683e-445c-a425-a51633fc13d9" />
+<img width="1908" height="935" alt="Знімок екрана 2026-02-06 125207" src="https://github.com/user-attachments/assets/984465a3-baab-4cdc-b04f-c7297bd0aa3f" />
